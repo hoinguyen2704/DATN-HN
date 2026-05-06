@@ -1,0 +1,252 @@
+{
+  "products": {
+    "breadcrumbCurrent": "Tất cả sản phẩm",
+    "mobileFilter": "Lọc sản phẩm",
+    "filterTitle": "Bộ lọc",
+    "searchTitle": "Tìm kiếm",
+    "searchPlaceholder": "Tên sản phẩm...",
+    "categoriesTitle": "Danh mục sản phẩm",
+    "allCategories": "Tất cả danh mục",
+    "brandsTitle": "Thương hiệu",
+    "clearFilters": "Xóa bộ lọc",
+    "pageTitle": "Tất cả sản phẩm",
+    "sortBy": "Sắp xếp theo:",
+    "sortOptions": {
+      "popular": "Phổ biến / Bán chạy",
+      "newest": "Mới nhất",
+      "bestRated": "Đánh giá cao",
+      "priceAsc": "Giá tăng dần",
+      "priceDesc": "Giá giảm dần"
+    },
+    "empty": {
+      "title": "Không tìm thấy sản phẩm nào",
+      "description": "Rất tiếc, chúng tôi không tìm thấy sản phẩm nào phù hợp với bộ lọc của bạn. Vui lòng thử lại với các tiêu chí khác."
+    },
+    "toasts": {
+      "loadFailed": "Tải sản phẩm thất bại!"
+    }
+  },
+  "flashSale": {
+    "empty": {
+      "title": "Chưa có Flash Sale",
+      "description": "Hãy quay lại sau để không bỏ lỡ các ưu đãi hấp dẫn!"
+    },
+    "endsIn": "Kết thúc sau:",
+    "remainingProducts": "Còn {{count}} sản phẩm",
+    "soldOut": "Đã hết",
+    "status": {
+      "scheduled": "Sắp diễn ra",
+      "ended": "Đã kết thúc",
+      "active": "Đang diễn ra"
+    },
+    "soldPercent": "{{percent}}% đã bán",
+    "defaultVariant": "Phiên bản mặc định",
+    "savedAmount": "Tiết kiệm {{amount}}",
+    "progressLabel": "Tiến độ ưu đãi",
+    "soldCount": "{{count}} đã bán",
+    "dealSlots": "{{count}} suất",
+    "heroEyebrow": "Chớp deal công nghệ",
+    "heroTitle": "Flash Sale đang diễn ra",
+    "heroDescription": "Giá sốc theo từng khung giờ, số lượng có hạn và cập nhật trực tiếp theo tồn kho từng chiến dịch.",
+    "activeCampaigns": "{{count}} chiến dịch đang hoạt động",
+    "summaryFallback": "Săn deal giới hạn với mức giá tốt nhất trong ngày và số lượng thay đổi theo thời gian thực.",
+    "campaignProducts": "{{count}} sản phẩm trong đợt sale",
+    "campaignRemaining": "Còn {{count}} suất ưu đãi",
+    "emptyProducts": "Chưa có sản phẩm nào trong chương trình này.",
+    "actions": {
+      "viewDetails": "Xem chi tiết",
+      "grabDeal": "Chớp deal ngay"
+    },
+    "countdown": {
+      "hours": "giờ",
+      "minutes": "phút",
+      "seconds": "giây"
+    }
+  },
+  "compare": {
+    "title": "So sánh sản phẩm",
+    "descriptionWithCategory": "So sánh trong danh mục <strong>{{category}}</strong> · Tối đa 4 sản phẩm",
+    "descriptionDefault": "Chọn sản phẩm để so sánh chi tiết · Chỉ so sánh cùng danh mục",
+    "selectedCount": "{{count}}/4 sản phẩm",
+    "clearAll": "Xóa tất cả",
+    "empty": {
+      "title": "Chưa có sản phẩm nào",
+      "description": "Thêm ít nhất 2 sản phẩm cùng danh mục để so sánh chi tiết thông số kỹ thuật, giá cả và đánh giá.",
+      "action": "Thêm sản phẩm đầu tiên"
+    },
+    "table": {
+      "title": "So sánh",
+      "category": "Danh mục",
+      "brand": "Thương hiệu",
+      "price": "Giá bán",
+      "rating": "Đánh giá",
+      "specs": "Thông số kỹ thuật",
+      "bestPrice": "Giá tốt nhất",
+      "highestRating": "Cao nhất",
+      "addProduct": "Thêm SP"
+    },
+    "modal": {
+      "title": "Chọn sản phẩm",
+      "lockedCategory": "Chỉ hiển thị sản phẩm trong danh mục <strong>{{category}}</strong>.",
+      "searchPlaceholderWithCategory": "Tìm trong {{category}}...",
+      "searchPlaceholder": "Tìm sản phẩm...",
+      "loading": "Đang tìm...",
+      "emptyWithQuery": "Không tìm thấy sản phẩm",
+      "emptyDefault": "Nhập tên sản phẩm để tìm",
+      "selected": "Đã chọn",
+      "select": "Chọn",
+      "differentCategory": "Khác danh mục"
+    }
+  },
+  "search": {
+    "breadcrumbCurrent": "Tìm kiếm sản phẩm",
+    "filterToggle": "Lọc sản phẩm",
+    "filterTitle": "Bộ lọc",
+    "categoryTitle": "Danh mục",
+    "brandTitle": "Thương hiệu",
+    "resultsFor": "Kết quả cho \"{{query}}\"",
+    "allProducts": "Tất cả sản phẩm",
+    "sortBy": "Sắp xếp:",
+    "empty": {
+      "title": "Không tìm thấy sản phẩm nào",
+      "description": "Vui lòng thử lại với các tiêu chí khác."
+    },
+    "toasts": {
+      "loadFailed": "Tìm kiếm thất bại!"
+    }
+  },
+  "productDetail": {
+    "variantFallback": "Cấu hình",
+    "toasts": {
+      "loadFailed": "Không thể tải thông tin sản phẩm!",
+      "loginAddToCart": "Vui lòng đăng nhập để thêm vào giỏ hàng!",
+      "loginBuyNow": "Vui lòng đăng nhập để mua hàng!",
+      "loginWishlist": "Vui lòng đăng nhập để thêm vào danh sách yêu thích!",
+      "selectVariant": "Vui lòng chọn phiên bản trước khi tiếp tục.",
+      "addedToCart": "Đã thêm {{count}} sản phẩm vào giỏ hàng!"
+    },
+    "notFound": {
+      "title": "Không tìm thấy sản phẩm",
+      "back": "Quay lại danh sách"
+    },
+    "relatedTitle": "Sản phẩm liên quan",
+    "meta": {
+      "reviewsCount": "{{count}} đánh giá",
+      "sold": "Đã bán {{count}}",
+      "selectedVariantSold": "Cấu hình đã chọn bán {{count}}",
+      "brand": "Thương hiệu",
+      "stockRemaining": "Còn {{count}} sản phẩm",
+      "available": "Sẵn hàng",
+      "discount": "Giảm {{percent}}%"
+    },
+    "pricing": {
+      "chooseVariantToSeePrice": "Vui lòng chọn đầy đủ cấu hình để xem giá.",
+      "discountOff": "{{percent}}% giảm",
+      "flashSale": "Flash Sale",
+      "flashSaleRemaining": "Còn {{count}} suất giá sốc"
+    },
+    "availability": {
+      "inactive": "Sản phẩm này đang bị ẩn và hiện không thể mua.",
+      "draft": "Sản phẩm này đang ở trạng thái bản nháp và hiện không thể mua.",
+      "comingSoon": "Sản phẩm này chưa mở bán.",
+      "unavailable": "Sản phẩm này hiện không thể mua."
+    },
+    "quantity": {
+      "title": "Số lượng",
+      "clearSelection": "Xóa lựa chọn",
+      "overMaxWarning": "Chỉ còn {{count}} sản phẩm có sẵn!",
+      "chooseMore": "Chọn thêm: {{attributes}}",
+      "availableCount": "{{count}} sản phẩm có sẵn",
+      "outOfStock": "Hết hàng",
+      "soldCount": "Đã bán: {{count}}"
+    },
+    "actions": {
+      "wishlist": "Yêu thích",
+      "addToCart": "Thêm vào giỏ",
+      "buyNow": "Mua ngay"
+    },
+    "tabs": {
+      "specs": "Thông số kỹ thuật",
+      "specsMeta": "{{count}} mục thông số",
+      "specHighlights": "Thông số nổi bật",
+      "specsIntro": "Nhóm thông số quan trọng để xem nhanh trước khi đọc toàn bộ cấu hình chi tiết.",
+      "showMoreSpecs": "Xem thêm thông số",
+      "showLessSpecs": "Thu gọn thông số",
+      "description": "Mô tả sản phẩm",
+      "descriptionMeta": "Bài viết & hình ảnh",
+      "descriptionEmptyMeta": "Chưa có nội dung",
+      "descriptionBadge": "Chi tiết sản phẩm",
+      "descriptionTitle": "Mô tả và điểm nổi bật",
+      "descriptionIntro": "Phần này trình bày đầy đủ mô tả, điểm nổi bật và nội dung chi tiết do shop hoặc thương hiệu cung cấp.",
+      "showFullDescription": "Xem toàn bộ mô tả",
+      "showLessDescription": "Thu gọn mô tả",
+      "reviews": "Đánh giá ({{count}})",
+      "reviewOverviewTitle": "Điểm đánh giá",
+      "reviewDistributionTitle": "Phân bố sao",
+      "reviewVerifiedBadge": "Đã mua xác thực",
+      "noSpecs": "Chưa có thông số kỹ thuật cho sản phẩm này.",
+      "noDescription": "Chưa có mô tả cho sản phẩm này.",
+      "reviewsCount": "{{count}} đánh giá",
+      "verifiedOnly": "Chỉ khách hàng đã mua và nhận hàng thành công mới có thể đánh giá.",
+      "round": "Lần {{count}}",
+      "variant": "Cấu hình: {{value}}",
+      "reviewImageAlt": "Ảnh đánh giá",
+      "shopReply": "Phản hồi từ shop",
+      "updatedReview": "Đánh giá lại ({{afterText}})",
+      "new": "Mới",
+      "sameDay": "trong ngày",
+      "afterDays": "sau {{count}} ngày",
+      "emptyReviews": "Chưa có đánh giá nào cho sản phẩm này.",
+      "emptyReviewsFiltered": "Không có đánh giá nào phù hợp với bộ lọc này.",
+      "reviewFilters": {
+        "all": "Tất cả",
+        "star": "{{star}} sao ({{count}})",
+        "withComment": "Có bình luận ({{count}})"
+      }
+    }
+  },
+  "productCard": {
+    "flashSaleSold": "Đã bán {{percent}}%",
+    "badges": {
+      "new": "Mới",
+      "discount": "Giảm {{percent}}%"
+    },
+    "status": {
+      "available": "Còn hàng",
+      "inactive": "Ngừng bán",
+      "draft": "Bản nháp",
+      "comingSoon": "Sắp về",
+      "contact": "Liên hệ",
+      "outOfStock": "Hết hàng"
+    },
+    "sold": "Đã bán {{count}}",
+    "originalPrice": "Giá gốc",
+    "actions": {
+      "wishlist": "Yêu thích",
+      "loginWishlist": "Vui lòng đăng nhập để thêm vào danh sách yêu thích!",
+      "loginCart": "Vui lòng đăng nhập để thêm vào giỏ hàng!",
+      "addToCart": "Thêm giỏ hàng",
+      "adding": "Đang thêm...",
+      "addedToCart": "Đã thêm {{name}} vào giỏ hàng!",
+      "addToCartFailed": "Thêm giỏ hàng thất bại! Vui lòng đăng nhập."
+    }
+  },
+  "variantSelector": {
+    "label": "Phiên bản",
+    "attributeFallback": "Thuộc tính {{index}}"
+  },
+  "wishlistPage": {
+    "summary": "{{count}} sản phẩm",
+    "title": "Danh sách yêu thích",
+    "description": "Lưu trữ những thiết bị công nghệ bạn đang để mắt tới",
+    "empty": {
+      "title": "Trái tim bạn đang trống trải!",
+      "description": "Bạn chưa thêm sản phẩm nào vào danh sách yêu thích. Hãy tiếp tục khám phá và lưu lại những món đồ công nghệ ưa thích để mua sau nhé.",
+      "action": "Khám phá ngay"
+    },
+    "actions": {
+      "buyOptions": "Tùy chọn mua",
+      "remove": "Xóa khỏi danh sách yêu thích"
+    }
+  }
+}

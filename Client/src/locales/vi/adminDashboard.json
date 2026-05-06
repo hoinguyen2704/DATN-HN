@@ -1,0 +1,182 @@
+{
+  "overview": {
+    "title": "Tổng quan",
+    "today": "Hôm nay",
+    "total": "Tổng cộng:",
+    "noEmail": "Không có email",
+    "defaultVariant": "Mặc định",
+    "refreshing": "Đang cập nhật dữ liệu...",
+    "loadingVariants": "Đang tải dữ liệu cấu hình...",
+    "detailsVisible": "Dữ liệu chi tiết đang được hiển thị...",
+    "reviewsSummary": "Từ {{count}} lượt đánh giá tổng hợp",
+    "charts": {
+      "orders": {
+        "title": "Thống kê đơn hàng",
+        "summaryTotal": "Tổng đơn (kỳ này)",
+        "summaryNew": "Đơn mới",
+        "summaryReturns": "Hủy/Trả",
+        "summaryPeak": "Cao nhất",
+        "empty": "Chưa có dữ liệu đơn hàng",
+        "tooltipSeries": "Đơn hàng"
+      },
+      "revenue": {
+        "title": "Biểu đồ doanh thu",
+        "summaryTotal": "Tổng doanh thu",
+        "summaryAverage": "Trung bình",
+        "summaryPeak": "Cao nhất ({{label}})",
+        "empty": "Chưa có dữ liệu doanh thu",
+        "tooltipSeries": "Doanh thu"
+      },
+      "categories": {
+        "title": "Thống kê số lượng hàng hóa bán theo danh mục",
+        "empty": "Chưa có dữ liệu danh mục",
+        "legendSold": "Số lượng bán",
+        "tooltipValue": "{{count}} sản phẩm",
+        "tooltipSeries": "Số lượng bán"
+      }
+    },
+    "lists": {
+      "topProductsTitle": "Top sản phẩm bán chạy",
+      "featuredCategoriesTitle": "Danh mục nổi bật",
+      "potentialCustomersTitle": "Khách hàng tiềm năng",
+      "empty": "Chưa có dữ liệu",
+      "soldSuffix": "{{count}} đã bán",
+      "categorySoldSuffix": "{{count}} SP ({{percent}}%)",
+      "ordersSuffix": "{{count}} đơn hàng",
+      "imageFallback": "N/A"
+    },
+    "bottom": {
+      "recentOrdersTitle": "Đơn hàng gần đây",
+      "reviewsTitle": "Thống kê đánh giá",
+      "emptyOrders": "Chưa có đơn hàng",
+      "totalReviews": "{{count}} đánh giá",
+      "monthThis": "Tháng này"
+    },
+    "loading": {
+      "recentOrders": "Đang tải đơn hàng gần đây...",
+      "revenue": "Đang tải dữ liệu doanh thu...",
+      "customers": "Đang tải khách hàng nổi bật...",
+      "products": "Đang tải sản phẩm nổi bật...",
+      "variants": "Đang tải top cấu hình...",
+      "reviews": "Đang tải thống kê đánh giá..."
+    },
+    "returns": {
+      "cancelledTitle": "Đơn bị hủy",
+      "cancelledDescription": "Khách hàng hủy hoặc không thanh toán thành công",
+      "requestedTitle": "Yêu cầu hoàn trả",
+      "requestedDescription": "Yêu cầu trả hàng hoàn tiền từ khách hàng"
+    },
+    "periods": {
+      "week": "Tuần",
+      "month": "Tháng",
+      "year": "Năm"
+    },
+    "actions": {
+      "topVariants": "Top cấu hình",
+      "exportReport": "Xuất báo cáo",
+      "exportTimedReport": "Xuất báo cáo theo thời gian",
+      "downloadPdf": "Tải PDF"
+    },
+    "empty": "Không thể tải dữ liệu dashboard"
+  },
+  "stats": {
+    "revenue": "Doanh thu",
+    "orders": {
+      "label": "Tổng đơn hàng",
+      "sub": "+{{count}} mới"
+    },
+    "customers": {
+      "label": "Tổng khách hàng",
+      "sub": "+{{count}} mới"
+    },
+    "productsSold": "SP bán ra",
+    "returns": {
+      "label": "Hoàn / Hủy",
+      "sub": "Hủy: {{cancelled}} | Hoàn: {{returned}}"
+    },
+    "reviews": {
+      "label": "Tổng đánh giá",
+      "sub": "+{{count}} mới"
+    }
+  },
+  "modals": {
+    "orders": "Đơn hàng gần đây",
+    "revenue": "Chi tiết doanh thu",
+    "customers": "Khách hàng tiềm năng",
+    "products": "Sản phẩm bán chạy",
+    "variants": "Cấu hình bán chạy",
+    "returns": "Thống kê Hoàn / Hủy",
+    "reviews": "Tổng quan đánh giá"
+  },
+  "tables": {
+    "rank": "Top",
+    "orders": {
+      "orderNumber": "Mã đơn",
+      "customer": "Khách hàng",
+      "orderDate": "Ngày đặt",
+      "total": "Tổng tiền",
+      "status": "Trạng thái"
+    },
+    "revenue": {
+      "time": "Thời gian",
+      "orders": "Đơn hàng",
+      "revenue": "Doanh thu",
+      "averageOrderValue": "Giá trị đơn trung bình"
+    },
+    "customers": {
+      "customer": "Khách hàng",
+      "orders": "Số đơn",
+      "spent": "Chi tiêu",
+      "lastOrder": "Đơn gần nhất"
+    },
+    "products": {
+      "product": "Sản phẩm",
+      "sold": "Đã bán",
+      "revenue": "Doanh thu"
+    },
+    "variants": {
+      "variant": "Cấu hình",
+      "product": "Sản phẩm",
+      "gross": "Gross",
+      "returned": "Return",
+      "net": "Net",
+      "revenue": "Doanh thu"
+    },
+    "returns": {
+      "requested": "Yêu cầu",
+      "approved": "Đã duyệt",
+      "rejected": "Từ chối",
+      "refunded": "Đã hoàn tiền"
+    },
+    "reviews": {
+      "total": "Tổng đánh giá",
+      "average": "Điểm trung bình",
+      "pending": "Chờ duyệt"
+    }
+  },
+  "toasts": {
+    "loadTopVariantsFailed": "Không thể tải danh sách cấu hình bán chạy",
+    "exportSuccess": "Xuất báo cáo thành công!",
+    "exportFailed": "Xuất báo cáo thất bại!",
+    "creatingPdf": "Đang tạo báo cáo PDF...",
+    "pdfSuccess": "Xuất báo cáo PDF thành công!",
+    "pdfFailed": "Xuất báo cáo PDF thất bại!"
+  },
+  "reportExport": {
+    "title": "Xuất báo cáo doanh thu theo thời gian",
+    "description": "Chọn khoảng ngày, tháng hoặc năm để xuất workbook doanh thu ra Excel.",
+    "rangeModeLabel": "Kiểu thời gian",
+    "modes": {
+      "custom": "Khoảng ngày",
+      "month": "Tháng",
+      "year": "Năm"
+    },
+    "fromDateLabel": "Từ ngày",
+    "toDateLabel": "Đến ngày",
+    "monthLabel": "Tháng",
+    "yearLabel": "Năm",
+    "invalidRange": "Vui lòng nhập khoảng thời gian hợp lệ trước khi xuất.",
+    "submit": "Xuất báo cáo",
+    "submitting": "Đang xuất..."
+  }
+}

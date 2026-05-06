@@ -1,0 +1,182 @@
+{
+  "title": "Thông tin thanh toán",
+  "cart": {
+    "title": "Giỏ hàng của bạn",
+    "itemsCount": "({{count}} sản phẩm)",
+    "empty": {
+      "title": "Giỏ hàng trống",
+      "description": "Có vẻ như bạn chưa thêm sản phẩm nào vào giỏ. Khám phá hàng ngàn deal hot ngay hôm nay!",
+      "action": "Mua sắm ngay"
+    },
+    "toasts": {
+      "itemUnavailable": "Sản phẩm hiện không còn khả dụng",
+      "maxQuantityReached": "Số lượng tối đa có thể mua là {{count}} sản phẩm",
+      "updateQtyFailed": "Cập nhật số lượng thất bại!",
+      "removeSuccess": "Đã xóa sản phẩm khỏi giỏ hàng",
+      "removeFailed": "Xóa sản phẩm thất bại!",
+      "clearSuccess": "Đã xóa toàn bộ giỏ hàng",
+      "actionFailed": "Thao tác thất bại!",
+      "selectItemsWarning": "Vui lòng chọn ít nhất 1 sản phẩm để thanh toán!"
+    },
+    "clearConfirm": "Xác nhận xóa toàn bộ giỏ hàng?",
+    "clearAction": "Xóa tất cả",
+    "removeSelectedConfirm": "Xác nhận xóa các sản phẩm được đánh dấu?",
+    "removeSelectedAction": "Xóa đã chọn",
+    "selectAll": "Chọn tất cả ({{count}})",
+    "selectedInfo": "Đã chọn ({{selected}}/{{total}})",
+    "changeConfigTitle": "Nhấn để đổi cấu hình khác",
+    "changeConfig": "Thay đổi",
+    "summary": {
+      "title": "Tóm tắt đơn hàng",
+      "selectedItems": "Sản phẩm đã chọn",
+      "subtotal": "Tạm tính",
+      "total": "Tổng cộng"
+    },
+    "checkout": "Thanh toán ({{count}})"
+  },
+  "address": {
+    "title": "Địa chỉ giao hàng",
+    "addNew": "Thêm địa chỉ mới",
+    "emptyTitle": "Bạn chưa có địa chỉ giao hàng nào",
+    "emptyDescription": "Vui lòng thêm địa chỉ để chúng tôi có thể giao hàng đến tận nơi cho bạn.",
+    "emptyAction": "Thêm địa chỉ ngay",
+    "default": "Mặc định",
+    "edit": "Sửa địa chỉ",
+    "saveSuccess": "Đã lưu địa chỉ giao hàng!",
+    "saveFailed": "Lưu địa chỉ thất bại!",
+    "form": {
+      "addTitle": "Thêm địa chỉ giao hàng mới",
+      "editTitle": "Sửa địa chỉ giao hàng",
+      "cancel": "Hủy bỏ",
+      "save": "Lưu địa chỉ",
+      "fullName": "Họ và tên người nhận",
+      "fullNamePlaceholder": "Nhập họ và tên",
+      "phoneNumber": "Số điện thoại liên hệ",
+      "phoneNumberPlaceholder": "Nhập số điện thoại",
+      "province": "Tỉnh/Thành phố",
+      "provincePlaceholder": "Ví dụ: Hà Nội",
+      "district": "Quận/Huyện",
+      "districtPlaceholder": "Ví dụ: Cầu Giấy",
+      "ward": "Phường/Xã",
+      "wardPlaceholder": "Ví dụ: Dịch Vọng Hậu",
+      "detailAddress": "Địa chỉ cụ thể (Số nhà, tên đường)",
+      "detailAddressPlaceholder": "Ví dụ: 123 Xuân Thủy",
+      "setDefault": "Đặt làm địa chỉ mặc định",
+      "setDefaultHint": "Chúng tôi sẽ dùng địa chỉ này ưu tiên cho các đơn hàng tiếp theo của bạn."
+    }
+  },
+  "items": {
+    "title": "Sản phẩm ({{count}})",
+    "product": "Sản phẩm",
+    "variant": "Phân loại",
+    "unitPrice": "Đơn giá",
+    "quantity": "Số lượng",
+    "lineTotal": "Tạm tính",
+    "unavailable": "Sản phẩm không còn khả dụng"
+  },
+  "payment": {
+    "title": "Phương thức thanh toán"
+  },
+  "note": {
+    "title": "Ghi chú",
+    "placeholder": "Ghi chú cho đơn hàng..."
+  },
+  "summary": {
+    "title": "Tóm tắt đơn hàng",
+    "couponPlaceholder": "Mã giảm giá",
+    "applyCoupon": "Áp dụng mã giảm giá",
+    "chooseVoucher": "Chọn từ kho voucher",
+    "subtotal": "Tạm tính",
+    "shippingFee": "Phí vận chuyển",
+    "freeShipping": "Miễn phí",
+    "productDiscount": "Giảm giá sản phẩm",
+    "shippingDiscount": "Giảm phí vận chuyển",
+    "vat": "Thuế VAT ({{percent}}%{{suffix}})",
+    "vatIncluded": ", đã gồm",
+    "total": "Tổng thanh toán",
+    "taxIncluded": "(Thuế đã bao gồm trong tổng thanh toán)",
+    "submit": "Xác nhận Đặt hàng",
+    "submitting": "Đang xử lý..."
+  },
+  "voucherModal": {
+    "title": "Chọn voucher",
+    "close": "Đóng",
+    "manualTitle": "Nhập mã",
+    "manualPlaceholder": "Nhập mã giảm giá",
+    "check": "Kiểm tra",
+    "appliedProduct": "Mã sản phẩm {{code}} đã được áp dụng.",
+    "appliedShipping": "Mã freeship {{code}} đã được áp dụng.",
+    "publicTitle": "Kho voucher",
+    "savedTitle": "Mã đã lưu",
+    "noPublic": "Hiện chưa có voucher public.",
+    "loginToViewSaved": "Đăng nhập để xem mã đã lưu.",
+    "noSaved": "Bạn chưa lưu voucher nào."
+  },
+  "voucherCard": {
+    "shippingTag": "Freeship",
+    "productTag": "Giảm giá SP",
+    "discountPercent": "Giảm {{value}}%",
+    "discountAmount": "Giảm {{value}}",
+    "minOrderValue": "Đơn tối thiểu {{value}}",
+    "expiry": "HSD {{date}}",
+    "remainingUses": "Còn {{count}} lượt",
+    "remove": "Bỏ áp dụng",
+    "apply": "Áp dụng",
+    "saved": "Đã lưu",
+    "removeSaved": "Bỏ lưu mã",
+    "saveToWallet": "Lưu vào ví",
+    "saving": "Đang lưu...",
+    "loginToSave": "Đăng nhập để lưu mã"
+  },
+  "appliedVoucher": {
+    "productTitle": "Voucher Sản Phẩm",
+    "shippingTitle": "Voucher Freeship",
+    "appliedCode": "Mã {{code}} đã áp dụng.",
+    "savedInWallet": "Đã lưu trong ví",
+    "saveToWallet": "Lưu vào ví",
+    "remove": "Bỏ áp dụng",
+    "loginToSave": "Đăng nhập để lưu mã"
+  },
+  "toasts": {
+    "couponRemoved": "Đã bỏ áp dụng mã giảm giá",
+    "couponApplied": "Áp dụng mã giảm giá thành công!",
+    "invalidCoupon": "Mã giảm giá không hợp lệ!",
+    "loginToSaveVoucher": "Vui lòng đăng nhập để lưu voucher",
+    "voucherSaved": "Đã lưu voucher vào ví",
+    "voucherSaveFailed": "Không thể lưu voucher",
+    "loginToManageVoucher": "Vui lòng đăng nhập để quản lý voucher",
+    "voucherUnsaved": "Đã bỏ lưu voucher",
+    "voucherUnsaveFailed": "Không thể bỏ lưu voucher",
+    "addressRequired": "Vui lòng chọn địa chỉ giao hàng!",
+    "cartEmpty": "Giỏ hàng trống!",
+    "cartUnavailable": "Có sản phẩm trong giỏ không còn khả dụng. Vui lòng cập nhật lại giỏ hàng.",
+    "orderSuccess": "Đặt hàng thành công!",
+    "orderFailed": "Đặt hàng thất bại!"
+  },
+  "vnpayReturn": {
+    "documentTitle": "Kết quả thanh toán VNPAY",
+    "errors": {
+      "missingTransaction": "Không tìm thấy thông tin giao dịch.",
+      "success": "Giao dịch thanh toán VNPAY thành công.",
+      "cancelled": "Bạn đã hủy giao dịch.",
+      "insufficientFunds": "Tài khoản không đủ số dư để thực hiện giao dịch.",
+      "dailyLimitExceeded": "Khách hàng vượt quá hạn mức giao dịch trong ngày.",
+      "failed": "Thanh toán thất bại. Lỗi từ phía ngân hàng hoặc VNPAY."
+    },
+    "success": {
+      "title": "Đặt hàng thành công!",
+      "orderCode": "Mã đơn hàng của bạn là <strong>#{{txnRef}}</strong>.",
+      "amount": "Số tiền",
+      "bank": "Ngân hàng",
+      "trackOrder": "Theo dõi đơn hàng",
+      "continueShopping": "Tiếp tục mua sắm"
+    },
+    "failed": {
+      "title": "Thanh toán thất bại",
+      "description": "{{message}} Vui lòng thử lại hoặc chọn phương thức thanh toán khác.",
+      "orderCode": "Mã đơn hàng",
+      "retry": "Thanh toán lại",
+      "backToCart": "Quay lại giỏ hàng"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+@custom-variant dark (&:where(.dark, .dark *));
+
+@utility text-ink {
+  @apply text-slate-900 dark:text-slate-100;
+}
+
+@utility text-body {
+  @apply text-slate-800 dark:text-slate-200;
+}
+
+@utility text-muted {
+  @apply text-slate-700 dark:text-slate-300;
+}
+
+@utility text-subtle {
+  @apply text-slate-600 dark:text-slate-400;
+}
